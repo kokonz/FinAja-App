@@ -1,0 +1,58 @@
+# Dart & Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.idea/
+.gradle/
+.metadata
+*.iml
+*.log
+local.properties
+
+# Generated Plugin Registrants
+linux/flutter/generated*
+windows/flutter/generated*
+macos/Flutter/
+ios/Flutter/
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Coverage & Docs
+coverage/
+doc/api/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Android Studio / Gradle
+/android/app/debug
+/android/app/profile
+/android/app/release
+.gradle/
+*.keystore
+
+# iOS / macOS
+Pods/
+DerivedData/
+ios/Flutter/
+macos/Flutter/
+
+# Release Artifacts
+*.aab
+*.apk
+/release/*.apk
+/release/*.aab
+
+# Misc
+*.tmp
+*.lock
+*.bak
